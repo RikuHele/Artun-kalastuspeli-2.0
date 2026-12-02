@@ -7,7 +7,7 @@
 /* Alexin tekemä tyylittely osio*/
 :root {
   --text: #FFFFFF;
-  --button: #E23B3B;
+  --button: #90b0ab;
   --font: "Pixelify Sans", "Courier New", monospace;
 }
 
@@ -61,10 +61,18 @@ h2 {
   max-width: 34ch;
   font-size: clamp(1.15rem, 2.6vw, 1.6rem);
   line-height: 1.5;
+  background-color: rgba(20, 48, 31, 0.85);
+  padding: 2rem;
+  border: 4px solid #ffffff;
 }
 
-.help-text p { margin: 0 0 1em; }
-.help-text p:last-child { margin-bottom: 0; }
+.help-text p { 
+  margin: 0 0 1em; 
+}
+
+.help-text p:last-child { 
+  margin-bottom: 0; 
+}
 
 .start {
   display: inline-block;
@@ -120,13 +128,20 @@ h2 {
   image-rendering: auto;
 }
 
+.shop {
+  position: relative;
+  min-height: 100vh;
+  background: url("assets/shop.png") center / cover no-repeat;
+  image-rendering: pixelated;
+}
+
 /* Alex kala */
 
 .fisher {
   position: absolute;
   left: 30%;
   bottom: 25%;
-  height: 50hv;
+  height: 50vh;
   transform: scaleX(-1);
   image-rendering: pixelated;
 }
