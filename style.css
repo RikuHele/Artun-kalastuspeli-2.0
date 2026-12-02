@@ -145,3 +145,12 @@ h2 {
   transform: scaleX(-1);
   image-rendering: pixelated;
 }
+
+/* Alex kala nappi*/
+
+.fish-button {
+    position:absolute;
+    bottom:2rem;
+    left:50%;
+    transform: translateX(-50%);
+}
