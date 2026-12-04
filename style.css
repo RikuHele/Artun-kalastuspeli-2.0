@@ -128,11 +128,87 @@ h2 {
   image-rendering: auto;
 }
 
+/* Aatos kauppa osiota */
+
 .shop {
   position: relative;
   min-height: 100vh;
-  background: url("assets/shop.png") center / cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 6rem 1.5rem 3vh;
+  background: url("assets/shop.png") center bottom / cover no-repeat;
   image-rendering: pixelated;
+}
+
+.shop-counter {
+  width: min(92vw, 60rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 4vw, 3rem);
+  align-items: end;
+}
+
+.shop-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.shop-slot:focus-visible {
+  outline: 4px solid #F2D14B;
+  outline-offset: 6px;
+}
+
+.product-spot {
+  width: 100%;
+  height: clamp(9rem, 26vh, 16rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.product-spot img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.product-name {
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 700;
+  color: var(--text);
+  background: var(--button);
+  border: none;
+  padding: 0.35em 1.1em;
+}
+
+.price-tag {
+  padding: 0.25rem 0.75rem;
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-weight: 700;
+  color: #2b170b;
+  background: #f6ebd2;
+  border: 3px solid #2b170b;
+}
+
+.money {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: var(--text);
+  background: var(--button);
+  padding: 0.5rem 1.1rem;
 }
 
 /* Alex kala */
