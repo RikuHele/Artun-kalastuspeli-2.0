@@ -200,6 +200,23 @@ h2 {
   border: 3px solid #2b170b;
 }
 
+.shop-message {
+  position: absolute;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0.6rem 1.4rem;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: var(--text);
+  background: var(--button);
+}
+
+.shop-message[hidden] {
+  display: none;
+}
+
 .money {
   position: absolute;
   top: 1.5rem;
@@ -209,6 +226,43 @@ h2 {
   color: var(--text);
   background: var(--button);
   padding: 0.5rem 1.1rem;
+}
+
+.hud {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+
+.hud .money,
+.item-counter {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  font-weight: 700;
+  color: var(--text);
+  background: var(--button);
+  padding: 0.5rem 1.1rem;
+}
+
+.item-counter img {
+  width: 1.6rem;
+  height: 1.6rem;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.item-counter .tree-icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  margin: -0.45rem -0.25rem;
+  image-rendering: auto;
 }
 
 /* Alex kala */
@@ -229,4 +283,85 @@ h2 {
     bottom:2rem;
     left:50%;
     transform: translateX(-50%);
+}
+
+.fish-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.qte {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.8rem;
+  text-align: center;
+  background: var(--button);
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 700;
+  z-index: 10;
+}
+
+.qte[hidden],
+.qte img[hidden],
+.qte-actions[hidden],
+.trash-warning[hidden] {
+  display: none;
+}
+
+.qte p {
+  margin: 0;
+}
+
+.qte img {
+  width: 8rem;
+  height: 8rem;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.qte-actions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.qte-btn {
+  font: inherit;
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-weight: 700;
+  color: var(--text);
+  background: #14301f;
+  border: none;
+  padding: 0.5em 1.1em;
+  cursor: pointer;
+}
+
+.trash-warning {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(90vw, 42rem);
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-weight: 700;
+  color: var(--text);
+  background: var(--button);
+  z-index: 20;
+}
+
+.trash-warning p {
+  margin: 0;
 }

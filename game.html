@@ -6,6 +6,7 @@
   <title>Arskan kalastuspeli 2</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="script.js"></script>
+  <script defer src="gamejs.js"></script>
 </head>
 <body>
 
@@ -16,6 +17,39 @@
     <a id="shop-link" class="start forward" href="shop.html" title="Kauppa">
       <img src="assets/shop-icon.png" alt="kauppa">
     </a>
+    <div class="hud">
+      <div id="money" class="money">0,00€</div>
+      <div class="item-counter">
+        <img class="tree-icon" src="assets/tree.png" alt="Luonto">
+        <span id="nature">0/3</span>
+      </div>
+      <div class="item-counter">
+        <img src="assets/lager.png" alt="Kalja">
+        <span id="kalja-count">0</span>
+      </div>
+      <div class="item-counter">
+        <img src="assets/tikkari.png" alt="Tikkari">
+        <span id="tikkari-count">0</span>
+      </div>
+      <div class="item-counter">
+        <img src="assets/soutuvene.png" alt="Soutuvene">
+        <span id="soutuvene-count">0</span>
+      </div>
+    </div>
+
+    <div id="qte" class="qte" hidden>
+      <p id="qte-text"></p>
+      <img id="qte-img" hidden alt="">
+      <div id="qte-actions" class="qte-actions" hidden>
+        <button id="keep-button" class="qte-btn" type="button"></button>
+        <button id="release-button" class="qte-btn" type="button">Heitä takaisin</button>
+      </div>
+    </div>
+
+    <div id="trash-warning" class="trash-warning" hidden>
+      <p>Roska kuuluu roskiin, ei vesistöön &gt;:( Tuhmasti tehty!</p>
+      <button id="warning-close" class="qte-btn" type="button">nojoo sori</button>
+    </div>
 
     <!-- Alexin kalamies ja kalastusnappi -->
 
@@ -23,9 +57,6 @@
     <button id="fish-button" class="start fish-button" type="button">Kalasta
 
     </button>
-    <script src="game.js">
-
-    </script>
 
   </main>
 

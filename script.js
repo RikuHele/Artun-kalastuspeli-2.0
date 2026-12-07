@@ -47,3 +47,58 @@ if (shopLink && !isOfAge) {
 if (document.querySelector(".shop") && !isOfAge) {
   window.location.replace("game.html");
 }
+
+function updateHud() {
+  const moneyDisplay = document.getElementById("money");
+  if (moneyDisplay) {
+    const savedMoney = Number(sessionStorage.getItem("moneyCents")) || 0;
+    moneyDisplay.textContent = `${(savedMoney / 100).toFixed(2).replace(".", ",")}€`;
+  }
+
+  const natureDisplay = document.getElementById("nature");
+  if (natureDisplay) {
+    natureDisplay.textContent = `${Number(sessionStorage.getItem("nature")) || 0}/3`;
+  }
+
+  for (const [id, key] of [
+    ["kalja-count", "kaljaCount"],
+    ["tikkari-count", "tikkariCount"],
+    ["soutuvene-count", "soutuveneCount"],
+  ]) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = Number(sessionStorage.getItem(key)) || 0;
+  }
+}
+
+updateHud();
+
+const shopMessage = document.getElementById("shop-message");
+let msgTimer = null;
+
+function showShopMessage(text) {
+  if (!shopMessage) return;
+  shopMessage.textContent = text;
+  shopMessage.hidden = false;
+  clearTimeout(msgTimer);
+  msgTimer = setTimeout(() => {
+    shopMessage.hidden = true;
+  }, 1500);
+}
+
+document.querySelectorAll(".shop-slot[data-item]").forEach((slot) => {
+  slot.addEventListener("click", () => {
+    const price = Number(slot.dataset.price);
+    const key = slot.dataset.item;
+    const money = Number(sessionStorage.getItem("moneyCents")) || 0;
+
+    if (money < price) {
+      showShopMessage("Ei tarpeeksi rahaa!");
+      return;
+    }
+
+    sessionStorage.setItem("moneyCents", money - price);
+    sessionStorage.setItem(key, (Number(sessionStorage.getItem(key)) || 0) + 1);
+    updateHud();
+    showShopMessage(`Ostit: ${slot.dataset.name}!`);
+  });
+});
