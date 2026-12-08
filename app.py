@@ -1,4 +1,5 @@
 from flask import Flask, send_from_directory
+import gamepy
 
 app = Flask(__name__)
 
