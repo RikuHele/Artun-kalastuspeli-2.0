@@ -1,0 +1,1 @@
+# Tänne siirretään gamejs tiedostosta backend toiminnot
