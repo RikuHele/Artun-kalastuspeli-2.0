@@ -14,15 +14,18 @@ Pelillä ei ole yhtä loppupistettä, tavoite on päästä mahdollisimman korkea
 
 ## Teknologia pelin taustalla
 
+### Ohjelman sisäiset teknologiat
+
 Ohjelman backend toimii Pythonilla, frontend käyttää HTML, JavaScript ja CSS koodia. Data siirtyy JSON-tiedostoilla ja pelaajien tallennukset ovat myös JSON-tiedostossa palvelimella.
 
 Pelin sisällä näkyy myös tulostaulukko, jossa parhaat kymmenen pelaajaa on listattu käytetyn rahan perusteella.
 
 Pelin toiminnan mahdollistaa flask, joka hakee tietoja muista tiedostoista käyttäen GET ja POST metodeja.
 
-Peli pyörii omalla kotipalvelimella, Cloudflare tunneli mahdollistaa pelaamisen missä tahansa omalla domainilla.
-TAI
-Peli pyörii renderillä.
+### Palvelin
+
+Peli pyörii omalla kotipalvelimella paikallisesti. Cloudflare tunneli mahdollistaa turvallisen sivuston julkaisun omalla domainilla julkiseen verkkoon.
+Palvelin käyttää Unraid-käyttöjärjestelmää. Palvelimella on oma yhden levyn SSD-pool (120gb SATA), joka on pyhitetty web-sivujen hostaamiselle. Unraidin sisällä pyörii web server dockerin sisällä, jolle on määritelty oma paikallinen osoite ja portti, Cloudflare yhdistää tähän kyseiseen IP-osoitteeseen ja porttiin. Web serverille on mahdollista päivittää GitHubista uusin versio, palvelimen resurssien säästämiseksi tarvittaessa ohjelma rakennetaan GitHubin pilvityökalulla ja palvelin saa vain päivitetyt toimivat tiedostot.
 
 ## Ohjeet
 
@@ -31,10 +34,12 @@ Peli pyörii jatkuvasti palvelimella, joten sitä pääsee pelaamaan mistä taha
 Pelin aloitussivulla on kattavat ohjeet pelin pelaamiseen.
 
 Pelin osoite:
-[linkki peliin]
+https://kalapeli.ikonen.dev/
 
 ## Työnjako
 
 Alkuun jaoimme työtehtävät niin, että kaikilla oli oma osa-alueensa. Arttu teki Pythonilla QTE systeemiä, Riku loi HTML tiedostot ja perustan sivustolle, Aatos teki kauppasivulle pohjan, Alex hoiti CSS tyylittelyä.
 
 Kun meillä oli pohja luotuna, siirryimme ryhmätyöskentelyyn kampuksella. Hoidimme sivuston loppuun yhdessä niin, että kaikki pääsivät osallistumaan tasapuolisesti.
+
+Projektin valmistuttua Aatos otti vastuun sivuston hostaamisesta omalla palvelimella.
