@@ -8,10 +8,19 @@
     <script defer src="script.js"></script>
 </head>
 <body>
+    <!-- Kauppanäkymä -->
     <main class="shop">
-        <a class="start back" href="game.html" title="Peli">
-            <img src="assets/fishing-icon.png" alt="Takaisin peliin">
-        </a>
+        <!-- Takaisin nappi ja tulostaulukkonappi -->
+        <div class="nav-buttons">
+            <a class="start nav-btn" href="game.html" title="Peli">
+                <img src="assets/fishing-icon.png" alt="Takaisin peliin">
+            </a>
+            <a class="start nav-btn" href="leaderboard.html" title="Tulostaulukko">
+                <img src="assets/leaderboard.png" alt="Tulostaulukko">
+            </a>
+        </div>
+
+        <!-- Pelaajan laskurit -->
         <div class="hud">
             <div id="money" class="money">0,00€</div>
             <div class="item-counter">
@@ -32,10 +41,12 @@
             </div>
         </div>
 
+        <!-- Ostoilmoitus sivun yläreunassa -->
         <p id="shop-message" class="shop-message" hidden></p>
 
+        <!-- Kaupan myyntitiski ja tuotteet -->
         <section class="shop-counter">
-            <button class="shop-slot" type="button" data-item="kaljaCount" data-price="199" data-name="Kalja">
+            <button class="shop-slot" type="button" data-item="kaljaCount">
                 <span class="product-spot">
                     <img src="assets/lager.png" alt="Kalja">
                 </span>
@@ -43,7 +54,7 @@
                 <span class="price-tag">1,99€</span>
             </button>
 
-            <button class="shop-slot" type="button" data-item="tikkariCount" data-price="90" data-name="Tikkari">
+            <button class="shop-slot" type="button" data-item="tikkariCount">
                 <span class="product-spot">
                     <img src="assets/tikkari.png" alt="Tikkari">
                 </span>
@@ -51,12 +62,12 @@
                 <span class="price-tag">0,90€</span>
             </button>
 
-            <button class="shop-slot" type="button" data-item="soutuveneCount" data-price="999999" data-name="Soutuvene">
+            <button class="shop-slot" type="button" data-item="soutuveneCount">
                 <span class="product-spot">
                     <img src="assets/soutuvene.png" alt="Soutuvene">
                 </span>
                 <span class="product-name">Soutuvene</span>
-                <span class="price-tag">9999,99€</span>
+                <span class="price-tag">99999,99€</span>
             </button>
         </section>
     </main>

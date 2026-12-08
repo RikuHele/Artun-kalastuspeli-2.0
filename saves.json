@@ -1,0 +1,20 @@
+{
+  "ADMIN": {
+    "name": "Admin",
+    "age": 67,
+    "money": 999999999,
+    "nature": 1,
+    "kaljaCount": 67,
+    "tikkariCount": 420,
+    "soutuveneCount": 67
+  },
+  "TESTI": {
+    "name": "EsimerkkiPelaaja",
+    "age": 69,
+    "money": 0,
+    "nature": 1,
+    "kaljaCount": 67,
+    "tikkariCount": 67,
+    "soutuveneCount": 67
+  }
+}
