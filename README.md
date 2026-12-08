@@ -10,11 +10,13 @@ Kalastaessa onkeen saattaa tarttua myös roskaa, jolloin pelaajalla on mahdollis
 
 Kaupan tuotteet toimivat merkkipaaluna näytön sivussa, jolla voit seurata pelin edistymistä.
 
-Pelillä ei ole loppupistettä, vaan pelaaja saa kalastaa niin kauan kuin itse haluaa. Peliin on mahdollista palata myöhemmin alussa annetulla tallennuskoodilla.
+Pelillä ei ole yhtä loppupistettä, tavoite on päästä mahdollisimman korkealle tulostaulukossa. Pelaaja saa kalastaa niin kauan kuin itse haluaa. Peliin on mahdollista palata myöhemmin alussa annetulla tallennuskoodilla.
 
 ## Teknologia pelin taustalla
 
 Ohjelman backend toimii Pythonilla, frontend käyttää HTML, JavaScript ja CSS koodia. Data siirtyy JSON-tiedostoilla ja pelaajien tallennukset ovat myös JSON-tiedostossa palvelimella.
+
+Pelin sisällä näkyy myös tulostaulukko, jossa parhaat kymmenen pelaajaa on listattu käytetyn rahan perusteella.
 
 Pelin toiminnan mahdollistaa flask, joka hakee tietoja muista tiedostoista käyttäen GET ja POST metodeja.
 
