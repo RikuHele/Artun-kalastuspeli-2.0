@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tulostaulukko - Arskan kalastuspeli 2</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Leaderboard -->
+  <main class="menu leaderboard">
+    <!-- Paluunapit peliin ja kauppaan -->
+    <div class="nav-buttons">
+      <a class="start nav-btn" href="game.html" title="Peli">
+        <img src="assets/fishing-icon.png" alt="Takaisin peliin">
+      </a>
+      <a id="shop-link" class="start nav-btn" href="shop.html" title="Kauppa" hidden>
+        <img src="assets/shop-icon.png" alt="Takaisin kauppaan">
+      </a>
+    </div>
+
+    <h2>Top 10</h2>
+
+    <!-- Top 10 taulukko -->
+    <table class="leaderboard-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Nimi</th>
+          <th><img src="assets/lager.png" alt="Kalja"></th>
+          <th><img src="assets/tikkari.png" alt="Tikkari"></th>
+          <th><img src="assets/soutuvene.png" alt="Soutuvene"></th>
+        </tr>
+      </thead>
+      <tbody id="leaderboard-body"></tbody>
+    </table>
+  </main>
+</body>
+</html>

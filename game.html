@@ -10,13 +10,22 @@
 </head>
 <body>
 
+  <!-- Pelinäkymä -->
   <main class="game">
-    <a class="start back" href="index.html" title="Valikko">
-      <img src="assets/home.png" alt="kotivalikko">
-    </a>
-    <a id="shop-link" class="start forward" href="shop.html" title="Kauppa">
-      <img src="assets/shop-icon.png" alt="kauppa">
-    </a>
+    <!-- Koti, kauppa ja leaderboard napit -->
+    <div class="nav-buttons">
+      <a class="start nav-btn" href="index.html" title="Valikko">
+        <img src="assets/home.png" alt="kotivalikko">
+      </a>
+      <a id="shop-link" class="start nav-btn" href="shop.html" title="Kauppa" hidden>
+        <img src="assets/shop-icon.png" alt="kauppa">
+      </a>
+      <a class="start nav-btn" href="leaderboard.html" title="Tulostaulukko">
+        <img src="assets/leaderboard.png" alt="tulostaulukko">
+      </a>
+    </div>
+
+    <!-- Laskurit: raha, luonto, tuotteet -->
     <div class="hud">
       <div id="money" class="money">0,00€</div>
       <div class="item-counter">
@@ -37,6 +46,7 @@
       </div>
     </div>
 
+    <!-- QTE valintaruutu -->
     <div id="qte" class="qte" hidden>
       <p id="qte-text"></p>
       <img id="qte-img" hidden alt="">
@@ -46,17 +56,15 @@
       </div>
     </div>
 
+    <!-- Varoitus jos roska lentää vesistöön -->
     <div id="trash-warning" class="trash-warning" hidden>
       <p>Roska kuuluu roskiin, ei vesistöön &gt;:( Tuhmasti tehty!</p>
       <button id="warning-close" class="qte-btn" type="button">nojoo sori</button>
     </div>
 
     <!-- Alexin kalamies ja kalastusnappi -->
-
     <img class="fisher" src="assets/fisher.png" alt="kalastaja">
-    <button id="fish-button" class="start fish-button" type="button">Kalasta
-
-    </button>
+    <button id="fish-button" class="start fish-button" type="button">Kalasta</button>
 
   </main>
 
